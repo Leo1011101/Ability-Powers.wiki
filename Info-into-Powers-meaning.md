@@ -9,3 +9,11 @@ All of these can act like others such as a ultimate acting like a ability but st
 * Ultimate: The stronger version of a power.
 
 * Spectacular: The most special ability. This is only unlocked when killing a vanilla boss mob(not including the Guardian and Ravager) or a entity with over 180 Max Health.
+
+# Keys-bind
+Key-binds can be changed in minecraft but are originally.
+* Passive: None
+* Support: X
+* Ability: C
+* Ultimate: R 
+* Spectacular: Z (though this can be None also)
