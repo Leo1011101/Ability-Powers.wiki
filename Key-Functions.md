@@ -3,4 +3,4 @@ Key-binds can be changed in minecraft but are originally.
 * Support: X
 * Ability: C
 * Ultimate: R 
-1. Spectacular: Z (though this can be None also)
+* Spectacular: Z (though this can be None also)
