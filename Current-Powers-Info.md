@@ -1,9 +1,16 @@
-# The Swarm
+These are the Currently added in Powers.
 
+
+# The Swarm
+To Earn this power you need to be bitten by a Swarm monster found in the End.
+This power good far range combat.
 
 
 # Haven
-
+To Earn this power you need to get a Fallen star that is dropped by fallen stars.
+This power can help its player survive many situations.
 
 
 # Spectral
+To Earn this power you need to be low on health while on the ground of soul sand/soil.
+This power is mainly used to help its player out in many ways.
