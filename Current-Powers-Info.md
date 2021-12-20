@@ -14,3 +14,8 @@ This power can help its player survive many situations.
 # Spectral
 To Earn this power you need to be low on health while on the ground of soul sand/soil.
 This power is mainly used to help its player out in many ways.
+
+
+# Master
+To Earn this power you need to use Master Chisel to chisel out a puppet using logs or planks.
+This Power is Mainly Used to Fight with its swarming and crowding.
