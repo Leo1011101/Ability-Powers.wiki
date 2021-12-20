@@ -26,4 +26,4 @@ This power is mainly used to help its player out in many ways.
 To Earn this power you need to use Master Chisel to chisel out a puppet using logs or planks.
 This Power is Mainly Used to Fight with its swarming and crowding.
 
-https://i.imgur.com/vWidlUT.png
+![](https://i.imgur.com/vWidlUT.png)
