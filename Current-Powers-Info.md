@@ -4,7 +4,7 @@ These are the Currently added in Powers.
 # The Swarm
 To Earn this power you need to be bitten by a Swarm monster found in the End.
 This power good far range combat.
-![](https://imgur.com/DCrg1Nj)
+![](https://i.imgur.com/DCrg1Nj.png)
 
 # Haven
 To Earn this power you need to get a Fallen star that is dropped by fallen stars.
