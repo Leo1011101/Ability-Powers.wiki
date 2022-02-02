@@ -3,7 +3,7 @@ These are the Currently added in Powers and contains Spoilers on what they do.
 
 # The Swarm
 To Earn this power you need to be bitten by a Swarm monster found in the End.
-This power good far range combat.
+This power is good far range combat.
 
 ![](https://i.imgur.com/DCrg1Nj.png)
 
