@@ -1,5 +1,25 @@
-Ability Powers Config file.
-`{
+### Ability Powers Config file.
+
+## Ticks
+Minecraft counts in Ticks and 20 Ticks = 1s, another example is 14 Ticks = 0.7s.
+
+## Percentage
+Most percentages in this config go in 0.1 = 10% etc, a example of this is 0.6232 = 62.32%.
+
+## Cooldown Effect Ticks
+This is the Cooldown when using the powers.
+
+## Effect Ticks
+This is the lasting affect of the power.
+
+# Specific Config info
+"Common_Spectacular_Earn_Health_Amount" This is the amount Health needed for a mob to give you the Spectacular Power.
+"[Power Name]_Can_Earn_Vanilla" This is if the power can be earned normally in survival mode. 
+"Haven_Support_Healing_Max_HP_Percent" This goes in normal Percentage like 65 = 65% etc.
+"Spectral_Ultimate_PerMHealth_Recovered" This goes in normal Percentage like 65 = 65% etc. This will recover missing health.
+
+
+{
   "Common_Lose_Ability_Death": false,
   "Common_Spectacular_Earnable": true,
   "Common_Spectacular_Earn_Health_Amount": 180,
@@ -36,7 +56,7 @@ Ability Powers Config file.
   "Spectral_Passive_Mob_Range": 48,
   "Spectral_Passive_Player_Range": 34,
   "Spectral_Support_Chance": 0.7,
-  "Spectral_Ultimate_PerMHealth_Recoverd": 25,
+  "Spectral_Ultimate_PerMHealth_Recovered": 25,
   "Spectral_Spectacular_Base_Damage": 1.5,
   "Master_Can_Earn_Vanilla": true,
   "Master_Support_Cooldown_Effect_Ticks": 210,
@@ -59,4 +79,4 @@ Ability Powers Config file.
   "Time_Keeper_Ability_Fracture_PerDamage": 10,
   "Time_Keeper_Ultimate_Range": 128,
   "Time_Keeper_Spectacular_Time_Saved": 100
-}`
+`
