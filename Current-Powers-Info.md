@@ -17,13 +17,20 @@ This power can help its player survive many situations.
 
 # Spectral
 To Earn this power you need to be low on health while on the ground of soul sand/soil.
-This power is mainly used to help its player out in many ways.
+This power helps its player out in many ways.
 
-![](https://i.imgur.com/QfIcRUR.png)
+![](https://imgur.com/yBzNUGH)
 
 
 # Master
 To Earn this power you need to use Master Chisel to chisel out a puppet using logs or planks.
-This Power is Mainly Used to Fight with its swarming and crowding.
+This Power is useful to Fight with its swarming and crowding.
 
 ![](https://i.imgur.com/vWidlUT.png)
+
+
+# Time Keeper
+To Earn this power you need to craft the needed Clock.
+This Power gives the player ways of fighting and surviving at the same time.
+
+![](https://imgur.com/Urf07Bx)
