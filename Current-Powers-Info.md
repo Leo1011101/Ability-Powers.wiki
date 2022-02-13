@@ -19,7 +19,7 @@ This power can help its player survive many situations.
 To Earn this power you need to be low on health while on the ground of soul sand/soil.
 This power helps its player out in many ways.
 
-![](https://i.imgur.com/yBzNUGH)
+![](https://i.imgur.com/yBzNUGH.png)
 
 
 # Master
@@ -33,4 +33,4 @@ This Power is useful to Fight with its swarming and crowding.
 To Earn this power you need to craft the needed Clock.
 This Power gives the player ways of fighting and surviving at the same time.
 
-![](https://i.imgur.com/Urf07Bx)
+![](https://i.imgur.com/Urf07Bx.png)
