@@ -16,8 +16,8 @@ This is the lasting affect of the power.
 "Haven_Support_Healing_Max_HP_Percent" This goes in normal Percentage like 65 = 65% etc.
 "Spectral_Ultimate_PerMHealth_Recovered" This goes in normal Percentage like 65 = 65% etc. This will recover missing health.
 
-
-{
+# config list
+`{
   "Common_Lose_Ability_Death": false,
   "Common_Spectacular_Earnable": true,
   "Common_Spectacular_Earn_Health_Amount": 180,
