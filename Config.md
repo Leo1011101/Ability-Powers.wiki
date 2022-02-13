@@ -1,5 +1,3 @@
-### Ability Powers Config file.
-
 ## Ticks
 Minecraft counts in Ticks and 20 Ticks = 1s, another example is 14 Ticks = 0.7s.
 
