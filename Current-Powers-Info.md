@@ -1,4 +1,4 @@
-These are the Currently added in Powers and contains Spoilers on what they do.
+These are the Currently added in Powers and contains **Spoilers** on what they do.
 
 
 # The Swarm
